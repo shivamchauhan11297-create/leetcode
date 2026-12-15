@@ -20,12 +20,11 @@ class Solution {
                     int r2 = r;
                     int c2 = c;
 
-                    // Find bottom boundary
                     while (r2 + 1 < m && land[r2 + 1][c] == 1) {
                         r2++;
                     }
 
-                    // Find right boundary
+                    
                     while (c2 + 1 < n && land[r][c2 + 1] == 1) {
                         c2++;
                     }
